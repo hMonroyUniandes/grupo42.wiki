@@ -8,4 +8,4 @@
 * [Diseño UML de la solución](Diseño-UML-de-la-solucion)
 ----------------------
 #### Documentación
-* [Glosario](Glosario)
+* [Glosario de conceptos](Glosario)
